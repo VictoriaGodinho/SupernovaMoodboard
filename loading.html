@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Curating…</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg">
+  <main class="center">
+    <div class="loaderCard">
+      <div class="spinner" aria-hidden="true"></div>
+      <div class="loaderTitle">Curating…</div>
+      <div class="loaderSub">Collecting intention into a single visual language.</div>
+      <div class="loaderHint" id="loaderHint"></div>
+    </div>
+  </main>
+
+  <script>
+    // Small “receipt-like” detail (optional)
+    const saved = JSON.parse(localStorage.getItem("vb_saved") || "[]");
+    const total = Number(localStorage.getItem("vb_total") || 0);
+    const hint = document.getElementById("loaderHint");
+    hint.textContent = `Saved ${saved.length}/${total}`;
+
+    // Redirect to final after a short beat
+    setTimeout(() => {
+      window.location.href = "final.html";
+    }, 1400);
+  </script>
+</body>
+</html>

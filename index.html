@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Victoria · Moodboard Curation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg">
+
+  <!-- HEADER -->
+  <header class="topbar">
+
+    <!-- SEARCH BAR -->
+    <div class="brand">
+      <div class="searchBar">
+        <svg class="searchIcon" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M21 21l-4.35-4.35m1.35-5.65a7 7 0 11-14 0 7 7 0 0114 0z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <span class="searchText">Victoria Godinho</span>
+      </div>
+
+      <div class="brand__sub">
+        Curate the images. Save all to reveal the moodboard.
+      </div>
+    </div>
+
+    <!-- ICONS -->
+    <div class="headerIcons">
+
+      <!-- HOME (active) -->
+      <button class="iconBtn" title="Home" style="opacity:.6; cursor:default">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M3 10.5L12 3l9 7.5V21a1 1 0 01-1 1h-5v-7H9v7H4a1 1 0 01-1-1z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+
+    <!-- PROGRESS -->
+    <div class="progress">
+      <div class="progress__label">
+        Saved <span id="savedCount">0</span>/<span id="totalCount">0</span>
+      </div>
+
+      <div class="progress__bar">
+        <div class="progress__fill" id="progressFill"></div>
+      </div>
+
+      <button class="btn btn--ghost" id="resetBtn" type="button">
+        Reset
+      </button>
+    </div>
+
+  </header>
+
+  <!-- RESULTS GRID -->
+  <main class="wrap">
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
